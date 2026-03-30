@@ -49,3 +49,12 @@ This app uses the GBIF Occurrence API to fetch biodiversity data.
 
 This project is licensed under the MIT License.
 
+---
+
+## 🎓 About
+
+This project was developed as the final project for the course  
+**"Swift Start: Introdução ao desenvolvimento em iOS"**  
+offered by the University of Porto.
+
+More info: https://www.up.pt/flv/pt/curso/FCUP/6331/
